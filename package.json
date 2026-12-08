@@ -25,18 +25,18 @@
     "report": "allure generate reports/allure-results"
   },
   "devDependencies": {
-    "@asyncapi/parser": "^3.6.4",
-    "@biomejs/biome": "^2.5.15",
-    "@fission-ai/openspec": "^1.14.1",
-    "@redocly/cli": "^2.63.0",
-    "@types/node": "^26.6.5",
-    "allure": "^3.20.1",
-    "allure-js-commons": "^3.13.0",
-    "allure-vitest": "^3.13.0",
-    "knip": "^6.41.0",
-    "lefthook": "^2.2.1",
+    "@asyncapi/parser": "^3.6.6",
+    "@biomejs/biome": "^2.6.9",
+    "@fission-ai/openspec": "^2.2.0",
+    "@redocly/cli": "^2.86.0",
+    "@types/node": "^26.6.11",
+    "allure": "^3.33.0",
+    "allure-js-commons": "^3.15.0",
+    "allure-vitest": "^3.15.0",
+    "knip": "^6.49.0",
+    "lefthook": "^2.2.4",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.4",
+    "vitest": "^5.1.2",
     "yaml": "^2.9.1"
   }
 }
